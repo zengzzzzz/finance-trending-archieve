@@ -80,28 +80,22 @@
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 125349,
-      "forks": 23972,
-      "period_stars": 215,
+      "stars": 125509,
+      "forks": 24014,
+      "period_stars": 641,
       "categories": [
         "Market Data & Financial Analysis"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 11,
-          "period_stars": 215
-        },
-        {
           "language": "typescript",
           "period": "daily",
-          "rank": 5,
-          "period_stars": 215
+          "rank": 7,
+          "period_stars": 641
         }
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     "juspay/hyperswitch": {
       "name": "juspay/hyperswitch",
