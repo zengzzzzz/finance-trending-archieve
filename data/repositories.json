@@ -80,9 +80,9 @@
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 125509,
-      "forks": 24014,
-      "period_stars": 641,
+      "stars": 125673,
+      "forks": 24047,
+      "period_stars": 161,
       "categories": [
         "Market Data & Financial Analysis"
       ],
@@ -90,12 +90,12 @@
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 7,
-          "period_stars": 641
+          "rank": 5,
+          "period_stars": 161
         }
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "juspay/hyperswitch": {
       "name": "juspay/hyperswitch",
@@ -141,6 +141,28 @@
       ],
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-21"
+    },
+    "ashishpatel26/500-ai-agents-projects": {
+      "name": "ashishpatel26/500-AI-Agents-Projects",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+      "language": "Python",
+      "stars": 41156,
+      "forks": 7364,
+      "period_stars": 77,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 7,
+          "period_stars": 77
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     }
   }
 }

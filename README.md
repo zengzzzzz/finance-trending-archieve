@@ -8,13 +8,14 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-06 (UTC+8)** · **6** projects archived · **0** new this month · **1** found today
+Updated: **2026-12-07 (UTC+8)** · **7** projects archived · **1** new this month · **2** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
 
-No new projects this month.
+* 【2026-12-07】[ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.  
+  `Python` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=social)
 
 <details>
 <summary>How it works, configuration, and running your own archive</summary>
