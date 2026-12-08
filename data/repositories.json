@@ -58,22 +58,22 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": 73588,
-      "forks": 57995,
-      "period_stars": 2174,
+      "stars": 76777,
+      "forks": 59736,
+      "period_stars": 245,
       "categories": [
         "Market Data & Financial Analysis"
       ],
       "sources": [
         {
           "language": "python",
-          "period": "weekly",
-          "rank": 4,
-          "period_stars": 2174
+          "period": "daily",
+          "rank": 11,
+          "period_stars": 245
         }
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-08"
     },
     "tauricresearch/tradingagents": {
       "name": "TauricResearch/TradingAgents",
