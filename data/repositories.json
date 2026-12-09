@@ -163,6 +163,50 @@
       ],
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
+    },
+    "shiyu-coder/kronos": {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 48635,
+      "forks": 8051,
+      "period_stars": 34,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 19,
+          "period_stars": 34
+        }
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    "yunaiv/ruoyi-vue-pro": {
+      "name": "YunaiV/ruoyi-vue-pro",
+      "url": "https://github.com/YunaiV/ruoyi-vue-pro",
+      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+      "language": "Java",
+      "stars": 40882,
+      "forks": 8755,
+      "period_stars": 30,
+      "categories": [
+        "Payments, Banking & Accounting"
+      ],
+      "sources": [
+        {
+          "language": "java",
+          "period": "daily",
+          "rank": 7,
+          "period_stars": 30
+        }
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     }
   }
 }
