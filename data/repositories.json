@@ -191,9 +191,9 @@
       "url": "https://github.com/YunaiV/ruoyi-vue-pro",
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
-      "stars": 40882,
-      "forks": 8755,
-      "period_stars": 30,
+      "stars": 40922,
+      "forks": 8762,
+      "period_stars": 35,
       "categories": [
         "Payments, Banking & Accounting"
       ],
@@ -201,12 +201,12 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 7,
-          "period_stars": 30
+          "rank": 13,
+          "period_stars": 35
         }
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     }
   }
 }
