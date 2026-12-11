@@ -8,11 +8,17 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-10 (UTC+8)** · **9** projects archived · **3** new this month · **1** found today
+Updated: **2026-12-12 (UTC+8)** · **11** projects archived · **5** new this month · **3** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-12】[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) - Performant financial charts built with HTML5 canvas  
+  `TypeScript` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/tradingview/lightweight-charts?style=social)
+
+* 【2026-12-12】[lballabio/QuantLib](https://github.com/lballabio/QuantLib) - The QuantLib C++ library  
+  `C++` · Quantitative Research & Trading · ![Stars](https://img.shields.io/github/stars/lballabio/QuantLib?style=social)
 
 * 【2026-12-09】[YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！  
   `Java` · Payments, Banking & Accounting · ![Stars](https://img.shields.io/github/stars/YunaiV/ruoyi-vue-pro?style=social)
