@@ -191,9 +191,9 @@
       "url": "https://github.com/YunaiV/ruoyi-vue-pro",
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
-      "stars": 40942,
-      "forks": 8765,
-      "period_stars": 23,
+      "stars": 40953,
+      "forks": 8766,
+      "period_stars": 24,
       "categories": [
         "Payments, Banking & Accounting"
       ],
@@ -201,8 +201,8 @@
         {
           "language": "java",
           "period": "daily",
-          "rank": 8,
-          "period_stars": 23
+          "rank": 15,
+          "period_stars": 24
         }
       ],
       "first_seen": "2026-12-09",
@@ -247,6 +247,28 @@
           "period": "daily",
           "rank": 13,
           "period_stars": 30
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12"
+    },
+    "tr4m0ryp/tr4mpass": {
+      "name": "tr4m0ryp/tr4mpass",
+      "url": "https://github.com/tr4m0ryp/tr4mpass",
+      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "language": "C",
+      "stars": 1683,
+      "forks": 426,
+      "period_stars": 7,
+      "categories": [
+        "Payments, Banking & Accounting"
+      ],
+      "sources": [
+        {
+          "language": "c",
+          "period": "daily",
+          "rank": 2,
+          "period_stars": 7
         }
       ],
       "first_seen": "2026-12-12",

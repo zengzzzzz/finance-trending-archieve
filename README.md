@@ -8,7 +8,7 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-12 (UTC+8)** · **11** projects archived · **5** new this month · **3** found today
+Updated: **2026-12-12 (UTC+8)** · **12** projects archived · **6** new this month · **4** found today
 
 [Monthly Archives](archived/README.md)
 
@@ -16,6 +16,9 @@ Updated: **2026-12-12 (UTC+8)** · **11** projects archived · **5** new this mo
 
 * 【2026-12-12】[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) - Performant financial charts built with HTML5 canvas  
   `TypeScript` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/tradingview/lightweight-charts?style=social)
+
+* 【2026-12-12】[tr4m0ryp/tr4mpass](https://github.com/tr4m0ryp/tr4mpass) - Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).  
+  `C` · Payments, Banking & Accounting · ![Stars](https://img.shields.io/github/stars/tr4m0ryp/tr4mpass?style=social)
 
 * 【2026-12-12】[lballabio/QuantLib](https://github.com/lballabio/QuantLib) - The QuantLib C++ library  
   `C++` · Quantitative Research & Trading · ![Stars](https://img.shields.io/github/stars/lballabio/QuantLib?style=social)
