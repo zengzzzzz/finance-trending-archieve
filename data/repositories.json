@@ -169,28 +169,22 @@
       "url": "https://github.com/shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
-      "stars": 48916,
-      "forks": 8115,
-      "period_stars": 65,
+      "stars": 49249,
+      "forks": 8259,
+      "period_stars": 352,
       "categories": [
         "Market Data & Financial Analysis"
       ],
       "sources": [
         {
-          "language": "all",
-          "period": "daily",
-          "rank": 9,
-          "period_stars": 65
-        },
-        {
           "language": "python",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 65
+          "rank": 4,
+          "period_stars": 352
         }
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     "yunaiv/ruoyi-vue-pro": {
       "name": "YunaiV/ruoyi-vue-pro",
