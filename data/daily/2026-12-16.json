@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "repositories": [
+    {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49401,
+      "forks": 8273,
+      "period_stars": 109,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 109
+        },
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 3,
+          "period_stars": 109
+        }
+      ]
+    },
+    {
+      "name": "tr4m0ryp/tr4mpass",
+      "url": "https://github.com/tr4m0ryp/tr4mpass",
+      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "language": "C",
+      "stars": 1723,
+      "forks": 429,
+      "period_stars": 16,
+      "categories": [
+        "Payments, Banking & Accounting"
+      ],
+      "sources": [
+        {
+          "language": "c",
+          "period": "daily",
+          "rank": 9,
+          "period_stars": 16
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://github.com/trending/c%2B%2B?since=daily",
+    "https://github.com/trending/c?since=daily",
+    "https://github.com/trending/go?since=daily",
+    "https://github.com/trending/java?since=daily",
+    "https://github.com/trending/javascript?since=daily",
+    "https://github.com/trending/python?since=daily",
+    "https://github.com/trending/typescript?since=daily",
+    "https://github.com/trending?since=daily"
+  ],
+  "schema_version": 1,
+  "scanned_repositories": 104
+}

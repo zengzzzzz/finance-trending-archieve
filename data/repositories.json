@@ -169,22 +169,28 @@
       "url": "https://github.com/shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
-      "stars": 49249,
-      "forks": 8259,
-      "period_stars": 352,
+      "stars": 49401,
+      "forks": 8273,
+      "period_stars": 109,
       "categories": [
         "Market Data & Financial Analysis"
       ],
       "sources": [
         {
+          "language": "all",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 109
+        },
+        {
           "language": "python",
           "period": "daily",
-          "rank": 4,
-          "period_stars": 352
+          "rank": 3,
+          "period_stars": 109
         }
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     "yunaiv/ruoyi-vue-pro": {
       "name": "YunaiV/ruoyi-vue-pro",
@@ -257,9 +263,9 @@
       "url": "https://github.com/tr4m0ryp/tr4mpass",
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
-      "stars": 1683,
-      "forks": 426,
-      "period_stars": 7,
+      "stars": 1723,
+      "forks": 429,
+      "period_stars": 16,
       "categories": [
         "Payments, Banking & Accounting"
       ],
@@ -267,12 +273,12 @@
         {
           "language": "c",
           "period": "daily",
-          "rank": 2,
-          "period_stars": 7
+          "rank": 9,
+          "period_stars": 16
         }
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-16"
     },
     "simonlin1212/vibe-research": {
       "name": "simonlin1212/Vibe-Research",
