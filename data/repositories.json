@@ -301,6 +301,28 @@
       ],
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13"
+    },
+    "expensify/app": {
+      "name": "Expensify/App",
+      "url": "https://github.com/Expensify/App",
+      "description": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
+      "language": "TypeScript",
+      "stars": 5144,
+      "forks": 4192,
+      "period_stars": 5,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "typescript",
+          "period": "daily",
+          "rank": 7,
+          "period_stars": 5
+        }
+      ],
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   }
 }

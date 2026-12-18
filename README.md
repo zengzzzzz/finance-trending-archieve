@@ -8,11 +8,14 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-17 (UTC+8)** · **13** projects archived · **7** new this month · **0** found today
+Updated: **2026-12-18 (UTC+8)** · **14** projects archived · **8** new this month · **1** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-18】[Expensify/App](https://github.com/Expensify/App) - Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.  
+  `TypeScript` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/Expensify/App?style=social)
 
 * 【2026-12-13】[simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) - Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 \| A research workbench for China A-shares, US and HK stocks.  
   `TypeScript` · Quantitative Research & Trading · ![Stars](https://img.shields.io/github/stars/simonlin1212/Vibe-Research?style=social)
