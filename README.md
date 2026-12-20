@@ -8,11 +8,17 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-19 (UTC+8)** · **14** projects archived · **8** new this month · **1** found today
+Updated: **2026-12-20 (UTC+8)** · **16** projects archived · **10** new this month · **2** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-20】[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.  
+  `Python` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/openbq-org/OpenBB?style=social)
+
+* 【2026-12-20】[jeequan/jeepay](https://github.com/jeequan/jeepay) - Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。  
+  `Java` · Payments, Banking & Accounting · ![Stars](https://img.shields.io/github/stars/jeequan/jeepay?style=social)
 
 * 【2026-12-18】[Expensify/App](https://github.com/Expensify/App) - Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.  
   `TypeScript` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/Expensify/App?style=social)
