@@ -80,9 +80,9 @@
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 125673,
-      "forks": 24047,
-      "period_stars": 161,
+      "stars": 126916,
+      "forks": 24219,
+      "period_stars": 102,
       "categories": [
         "Market Data & Financial Analysis"
       ],
@@ -90,12 +90,12 @@
         {
           "language": "typescript",
           "period": "daily",
-          "rank": 5,
-          "period_stars": 161
+          "rank": 15,
+          "period_stars": 102
         }
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-21"
     },
     "juspay/hyperswitch": {
       "name": "juspay/hyperswitch",
@@ -367,6 +367,28 @@
       ],
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20"
+    },
+    "shy3130/tick-stock-panel": {
+      "name": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "language": "Python",
+      "stars": 9243,
+      "forks": 2270,
+      "period_stars": 69,
+      "categories": [
+        "Quantitative Research & Trading"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 15,
+          "period_stars": 69
+        }
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     }
   }
 }

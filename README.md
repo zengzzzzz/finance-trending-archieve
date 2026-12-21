@@ -8,11 +8,14 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-20 (UTC+8)** · **16** projects archived · **10** new this month · **2** found today
+Updated: **2026-12-21 (UTC+8)** · **17** projects archived · **11** new this month · **2** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-21】[shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) - TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 \| LLM能力驱使策略定制+个股分析+复盘 \| 自由接入第三方数据源与个性化扩展数据 \| 能力插件化可自由扩展开发  
+  `Python` · Quantitative Research & Trading · ![Stars](https://img.shields.io/github/stars/shy3130/tick-stock-panel?style=social)
 
 * 【2026-12-20】[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.  
   `Python` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/openbq-org/OpenBB?style=social)
