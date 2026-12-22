@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-22",
+  "repositories": [
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 127019,
+      "forks": 24231,
+      "period_stars": 109,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "typescript",
+          "period": "daily",
+          "rank": 8,
+          "period_stars": 109
+        }
+      ]
+    },
+    {
+      "name": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "language": "Python",
+      "stars": 31621,
+      "forks": 4629,
+      "period_stars": 143,
+      "categories": [
+        "Quantitative Research & Trading",
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 12,
+          "period_stars": 143
+        }
+      ]
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars": 78361,
+      "forks": 60301,
+      "period_stars": 137,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "all",
+          "period": "daily",
+          "rank": 16,
+          "period_stars": 137
+        },
+        {
+          "language": "python",
+          "period": "daily",
+          "rank": 7,
+          "period_stars": 137
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://github.com/trending/c%2B%2B?since=daily",
+    "https://github.com/trending/c?since=daily",
+    "https://github.com/trending/go?since=daily",
+    "https://github.com/trending/java?since=daily",
+    "https://github.com/trending/javascript?since=daily",
+    "https://github.com/trending/python?since=daily",
+    "https://github.com/trending/typescript?since=daily",
+    "https://github.com/trending?since=daily"
+  ],
+  "schema_version": 1,
+  "scanned_repositories": 103
+}
