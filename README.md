@@ -8,11 +8,14 @@ A daily, deduplicated archive of finance projects on GitHub Trending, with month
 
 Browse directly on GitHub. Projects are listed once, in the month they were first discovered.
 
-Updated: **2026-12-24 (UTC+8)** · **18** projects archived · **12** new this month · **0** found today
+Updated: **2026-12-25 (UTC+8)** · **19** projects archived · **13** new this month · **1** found today
 
 [Monthly Archives](archived/README.md)
 
 ## New This Month
+
+* 【2026-12-25】[Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) - FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.  
+  `C++` · Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=social)
 
 * 【2026-12-22】[wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)  
   `Python` · Quantitative Research & Trading, Market Data & Financial Analysis · ![Stars](https://img.shields.io/github/stars/wilsonfreitas/awesome-quant?style=social)

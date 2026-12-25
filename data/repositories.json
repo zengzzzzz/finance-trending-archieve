@@ -412,6 +412,28 @@
       ],
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    "fincept-corporation/finceptterminal": {
+      "name": "Fincept-Corporation/FinceptTerminal",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
+      "language": "C++",
+      "stars": 35075,
+      "forks": 5006,
+      "period_stars": 29,
+      "categories": [
+        "Market Data & Financial Analysis"
+      ],
+      "sources": [
+        {
+          "language": "c++",
+          "period": "daily",
+          "rank": 4,
+          "period_stars": 29
+        }
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
     }
   }
 }
